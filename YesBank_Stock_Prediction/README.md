@@ -1,32 +1,27 @@
-# Yes Bank Stock Closing Price Prediction (Regression)
+# Yes Bank Stock Closing Price Prediction
 
-This project builds a **regression model** to predict the **closing price** of Yes Bank stock using historical market data.
+Historical stock time-series analysis exploring how closing prices evolve over time.
 
-## 🎯 Objective
-To understand how market features (open, high, low, volume, etc.) affect the closing price and to build a model that can predict future closing prices.
+## Objective
+Compare statistical forecasting methods using historical closing-price observations.
 
-## 📂 Dataset
-- Historical daily stock data for Yes Bank
-- Columns include: Date, Open, High, Low, Close, Volume, etc.
+## Workflow
+- Inspect and clean OHLC data; examine trends and distributions.
+- Analyze historical price behavior and correlations.
+- Reserve the final 10 observations for testing.
+- Fit and compare ARIMA and SARIMA models, including parameter exploration.
+- Assess forecast error with MAE and RMSE and visualize predicted versus actual closing prices.
 
-## 🛠️ Tools & Technologies
-- Python (Pandas, NumPy, Scikit-learn, Matplotlib)
-- Jupyter/Colab Notebook
+## Tools
+Python, Pandas, NumPy, Matplotlib, Seaborn, Statsmodels and Scikit-learn.
 
-## 🔍 Key Steps
-- Data cleaning and handling missing values
-- Exploratory data analysis and correlation study
-- Feature scaling (if used) and train–test split
-- Regression modelling (e.g., Linear Regression / other models)
-- Model evaluation using MSE, RMSE, and R²
+## Notebook
+[Open the original project notebook](YesBank_Stock_Prediction.ipynb).
 
-## 📊 Key Insights
-- Understood which variables have strong correlation with closing price
-- Built a baseline regression model for stock price prediction
-- Interpreted model performance using standard regression metrics
+To reproduce, provide the original historical dataset, update the Colab data path, install the dependencies and run the notebook in order.
 
-## 📁 Files
-- `YesBank_Stock_Prediction.ipynb` – model building and evaluation
+## Limitations
+Historical test performance is not evidence of future investment returns. A stronger evaluation would use rolling-origin backtesting, a naive baseline and independent parameter selection. Stock prices are affected by unpredictable market conditions.
 
-## 👤 Author
-Mukesh Regar
+## Contributions
+Team project; Mukesh Regar and the other contributors are credited in the notebook.
