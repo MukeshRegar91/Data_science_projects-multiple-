@@ -1,31 +1,27 @@
-# Google Play Store App Review Analysis (EDA)
+# Google Play Store App Analytics
 
-This project explores Google Play Store app data to understand how **ratings, reviews, installs, and categories** influence app performance.
+Exploratory analysis of Google Play Store app data to understand ratings, review activity, installs and category-level patterns.
 
-## 🎯 Objective
-To analyze Play Store apps and find what factors are linked with **higher ratings, more installs, and better user engagement**.
+## Business questions
+- Which categories show strong engagement?
+- How do free and paid apps compare?
+- What relationships exist between ratings, reviews, installs and app characteristics?
 
-## 📂 Dataset
-- App-level data: category, rating, reviews, installs, price, size, type (free/paid), etc.
-- User review information for sentiment and feedback patterns.
+## Workflow
+Inspect data types and distributions; prepare app-level data; compare groups; visualize trends; interpret findings for product and market analysis.
 
-## 🛠️ Tools & Technologies
-- Python (Pandas, NumPy, Matplotlib, Seaborn)
-- Jupyter/Colab Notebook
+## Tools
+Python, Pandas, NumPy, Matplotlib and Seaborn.
 
-## 🔍 Key Steps
-- Data cleaning: removing duplicates, fixing data types, handling missing values
-- Univariate & bivariate analysis of ratings, installs, and price
-- Category-wise comparison and visualization
-- Basic sentiment overview from user reviews (positive/negative trends)
+## Files
+- [Analysis notebook](PlayStore_App_Review_EDA.ipynb)
+- [Python dependencies](requirements.txt)
 
-## 📊 Key Insights
-- Identified **top-performing app categories** by rating and installs
-- Found patterns in **free vs paid apps**
-- Highlighted how **reviews and installs** relate to app rating
+## Reproduce the analysis
+Obtain the original permitted Play Store dataset and the prepared CSV referenced by the notebook, or reproduce the preparation from the available data. Open in Google Colab or install dependencies with `python -m pip install -r requirements.txt`. Update Google Drive and local CSV paths before executing. The CSVs are not bundled.
 
-## 📁 Files
-- `PlayStore_App_Review_EDA.ipynb` – full notebook with analysis
+## Limitations
+App ratings and installs are observational; relationships do not establish causality. Store listings may change over time.
 
-## 👤 Author
-Mukesh Regar
+## Contributions
+Team project. Mukesh Regar and the original contributors are credited in the notebook.

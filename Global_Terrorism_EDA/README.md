@@ -1,31 +1,27 @@
-# Global Terrorism Exploratory Data Analysis (EDA)
+# Global Terrorism — Exploratory Data Analysis
 
-This project analyzes the Global Terrorism dataset to understand how terrorist incidents vary across **countries, time, attack types, and targets**.
+A Python portfolio project examining historical incident data through aggregate trends, data quality and visualization. The aim is to demonstrate analytical techniques that support research and prevention-oriented understanding.
 
-## 🎯 Objective
-To identify key patterns and trends in global terrorism incidents that can help researchers, policymakers, and security teams understand high-risk regions and attack behaviours.
+## Analytical objectives
+- Inspect dataset quality, missing values and categorical fields.
+- Explore historical incident frequency and broad geographical patterns.
+- Build clear aggregate visualizations and communicate limitations.
 
-## 📂 Dataset
-- Source: Global Terrorism Database (GTD)
-- Contains information about **year, country, city, attack type, target, weapons, casualties**, etc.
+## Tools
+Python, Pandas, NumPy, Matplotlib, Seaborn and Missingno.
 
-## 🛠️ Tools & Technologies
-- Python (Pandas, NumPy, Matplotlib, Seaborn)
-- Jupyter/Colab Notebook
+## Files
+- [Analysis notebook](Global_Terrorism_EDA.ipynb)
+- [Python dependencies](requirements.txt)
 
-## 🔍 Key Steps
-- Data cleaning: handling missing values, filtering irrelevant columns
-- Feature engineering: creating year-wise and region-wise summaries
-- Exploratory analysis using groupby and pivot tables
-- Visualizations for trends over time and by region
+## Run the notebook
+1. Obtain the Global Terrorism Database dataset from its authorized provider and observe its terms of use. The dataset is not distributed here.
+2. Open the notebook in Google Colab, or create a virtual environment and install dependencies using `python -m pip install -r requirements.txt`.
+3. Adapt the notebook's Google Drive mount and CSV path to your environment. The notebook reads the CSV using Latin-1 encoding.
+4. Run the cells in order and interpret aggregated results in context.
 
-## 📊 Key Insights
-- Identified **most affected countries and regions** over the years
-- Observed **rising and falling trends** of attacks over time
-- Highlighted **most common attack types and targets**
+## Limitations
+Historical reporting coverage, missing values and classification differences may affect comparisons. This educational analysis is not a prediction or risk assessment tool.
 
-## 📁 Files
-- `Global_Terrorism_EDA.ipynb` – complete analysis notebook
-
-## 👤 Author
-Mukesh Regar
+## Contributions
+Portfolio maintained by Mukesh Regar; original notebook credits are retained.

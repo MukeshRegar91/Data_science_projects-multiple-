@@ -15,6 +15,9 @@ Compare statistical forecasting methods using historical closing-price observati
 ## Tools
 Python, Pandas, NumPy, Matplotlib, Seaborn, Statsmodels and Scikit-learn.
 
+## Reproduction
+Install the Python dependencies from [requirements.txt](requirements.txt) using `python -m pip install -r requirements.txt`. The original notebook uses Google Colab; adapt its Drive mount and input path if running locally. The dependencies are a starting environment, not a tested lockfile.
+
 ## Notebook
 [Open the original project notebook](YesBank_Stock_Prediction.ipynb).
 
